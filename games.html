@@ -1,0 +1,436 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>بازی‌ها - Reality Gaming</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@400;500;700;900&family=Orbitron:wght@400;700;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/animations.css">
+</head>
+<body>
+    <!-- هدر -->
+    <header class="header">
+        <nav class="navbar">
+            <div class="nav-container">
+                <a href="index.html" class="logo">
+                    <i class="fas fa-gamepad"></i>
+                    <span>Reality</span>Gaming
+                </a>
+                
+                <div class="nav-links" id="navLinks">
+                    <a href="index.html" class="nav-link"><i class="fas fa-home"></i> صفحه اصلی</a>
+                    <a href="products.html" class="nav-link"><i class="fas fa-box"></i> محصولات</a>
+                    <a href="games.html" class="nav-link active"><i class="fas fa-gamepad"></i> بازی‌ها</a>
+                    <a href="features.html" class="nav-link"><i class="fas fa-star"></i> ویژگی‌ها</a>
+                    <a href="about.html" class="nav-link"><i class="fas fa-info-circle"></i> درباره ما</a>
+                </div>
+                
+                <div class="nav-actions">
+                    <button class="theme-toggle" id="themeToggle">
+                        <i class="fas fa-moon"></i>
+                    </button>
+                    <button class="btn btn-primary">ورود / ثبت‌نام</button>
+                    <button class="mobile-menu-btn" id="mobileMenuBtn">
+                        <i class="fas fa-bars"></i>
+                    </button>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <!-- هیرو صفحه بازی‌ها -->
+    <section class="page-hero games-hero">
+        <div class="container">
+            <div class="page-hero-content animate-fade-in">
+                <h1 class="page-title">جهان بی‌پایان بازی‌ها</h1>
+                <p class="page-subtitle">کشف جدیدترین و محبوب‌ترین بازی‌ها در همه پلتفرم‌ها</p>
+                <div class="page-hero-breadcrumb">
+                    <a href="index.html">صفحه اصلی</a> / <span>بازی‌ها</span>
+                </div>
+            </div>
+        </div>
+        
+        <div class="hero-search animate-fade-up" style="animation-delay: 0.3s">
+            <div class="search-container">
+                <input type="text" placeholder="جستجوی بازی‌ها..." id="gameSearch">
+                <button class="search-btn">
+                    <i class="fas fa-search"></i>
+                </button>
+            </div>
+            <div class="search-tags">
+                <span class="tag-label">دسته‌بندی‌های محبوب:</span>
+                <a href="#" class="tag">اکشن</a>
+                <a href="#" class="tag">ماجراجویی</a>
+                <a href="#" class="tag">نقش آفرینی</a>
+                <a href="#" class="tag">مسابقه‌ای</a>
+                <a href="#" class="tag">ورزشی</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- بخش بازی‌های ویژه -->
+    <section class="section featured-section">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">بازی‌های ویژه این هفته</h2>
+                <a href="#" class="view-all">مشاهده همه <i class="fas fa-arrow-left"></i></a>
+            </div>
+            
+            <div class="featured-games-slider">
+                <div class="slider-container" id="gamesSlider">
+                    <!-- بازی 1 -->
+                    <div class="slider-item">
+                        <div class="featured-game-card">
+                            <div class="featured-game-image">
+                                <img src="./img/AW-16568i.jpg" alt="بازی Cyber Legends">
+                                <div class="featured-game-overlay">
+                                    <button class="btn btn-primary btn-large">بازی کنید</button>
+                                    <button class="btn btn-secondary btn-large">مشاهده تریلر</button>
+                                </div>
+                            </div>
+                            <div class="featured-game-content">
+                                <div class="game-info">
+                                    <span class="game-category">اکشن - ماجراجویی</span>
+                                    <span class="game-rating"><i class="fas fa-star"></i> ۴.۸</span>
+                                </div>
+                                <h3 class="game-title">Cyber Legends 2077</h3>
+                                <p class="game-description">یک بازی نقش‌آفرینی اکشن در دنیای سایبرپانک آینده‌نگرانه</p>
+                                <div class="game-platforms">
+                                    <span class="platform"><i class="fab fa-playstation"></i></span>
+                                    <span class="platform"><i class="fab fa-xbox"></i></span>
+                                    <span class="platform"><i class="fas fa-desktop"></i></span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- بازی 2 -->
+                    <div class="slider-item">
+                        <div class="featured-game-card">
+                            <div class="featured-game-image">
+                                <img src="./img/AW-16432i.jpg" alt="بازی Ancient Quest">
+                                <div class="featured-game-overlay">
+                                    <button class="btn btn-primary btn-large">بازی کنید</button>
+                                    <button class="btn btn-secondary btn-large">مشاهده تریلر</button>
+                                </div>
+                            </div>
+                            <div class="featured-game-content">
+                                <div class="game-info">
+                                    <span class="game-category">نقش آفرینی</span>
+                                    <span class="game-rating"><i class="fas fa-star"></i> ۴.۹</span>
+                                </div>
+                                <h3 class="game-title">Ancient Quest: Dragon's Tale</h3>
+                                <p class="game-description">ماجراجویی حماسی در دنیای فانتزی پر از اژدها و جادو</p>
+                                <div class="game-platforms">
+                                    <span class="platform"><i class="fab fa-playstation"></i></span>
+                                    <span class="platform"><i class="fas fa-desktop"></i></span>
+                                    <span class="platform"><i class="fab fa-switch"></i></span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="slider-controls">
+                    <button class="slider-prev" id="sliderPrev">
+                        <i class="fas fa-chevron-right"></i>
+                    </button>
+                    <button class="slider-next" id="sliderNext">
+                        <i class="fas fa-chevron-left"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- بخش دسته‌بندی بازی‌ها -->
+    <section class="section games-categories">
+        <div class="container">
+            <h2 class="section-title">بر اساس دسته‌بندی</h2>
+            <p class="section-subtitle">بازی مورد علاقه خود را در هر سبکی پیدا کنید</p>
+            
+            <div class="categories-grid">
+                <div class="game-category-card animate-scale">
+                    <div class="category-content">
+                        <h3 class="category-title">GAMING SPANNING</h3>
+                        <p class="category-count">۱۵۶ بازی</p>
+                    </div>
+                    <div class="category-image">
+                        <img src="./img/AW-16432i.jpg" alt="گیمینگ اسپنینگ">
+                    </div>
+                </div>
+                
+                <div class="game-category-card animate-scale" style="animation-delay: 0.1s">
+                    <div class="category-content">
+                        <h3 class="category-title">ACTION - PACKED</h3>
+                        <p class="category-count">۸۹ بازی</p>
+                    </div>
+                    <div class="category-image">
+                        <img src="./img/22716-thickbox_default-pwstr-dywary-kd-AW-15063.jpg" alt="اکشن">
+                    </div>
+                </div>
+                
+                <div class="game-category-card animate-scale" style="animation-delay: 0.2s">
+                    <div class="category-content">
+                        <h3 class="category-title">MIND - BENDING</h3>
+                        <p class="category-count">۶۷ بازی</p>
+                    </div>
+                    <div class="category-image">
+                        <img src="./img/AW-16332i.jpg" alt="معمایی">
+                    </div>
+                </div>
+                
+                <div class="game-category-card animate-scale" style="animation-delay: 0.3s">
+                    <div class="category-content">
+                        <h3 class="category-title">COLLECTION OF GAMES</h3>
+                        <p class="category-count">۳۴۵ بازی</p>
+                    </div>
+                    <div class="category-image">
+                        <img src="./img/22716-thickbox_default-pwstr-dywary-kd-AW-15063.jpg" alt="مجموعه بازی">
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- بخش همه بازی‌ها -->
+    <section class="section all-games">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">همه بازی‌ها</h2>
+                <div class="games-filter">
+                    <select id="gamesFilter" class="filter-select">
+                        <option value="all">همه پلتفرم‌ها</option>
+                        <option value="pc">کامپیوتر</option>
+                        <option value="ps">پلی‌استیشن</option>
+                        <option value="xbox">ایکسباکس</option>
+                        <option value="switch">نینتندو سوئیچ</option>
+                        <option value="mobile">موبایل</option>
+                    </select>
+                </div>
+            </div>
+            
+            <div class="all-games-grid">
+                <!-- بازی 1 -->
+                <div class="all-game-card animate-slide-up">
+                    <div class="all-game-image">
+                        <img src="./img/والپیپر-نئونی-گیمری-smite-1024x576.jpg" alt="بازی VR">
+                        <div class="game-badge">VR</div>
+                    </div>
+                    <div class="all-game-content">
+                        <h3 class="game-title">Virtual Reality Arena</h3>
+                        <p class="game-description">تجربه واقعیت مجازی کامل در میدان نبرد</p>
+                        <div class="game-details">
+                            <span class="game-size"><i class="fas fa-download"></i> ۴۵ GB</span>
+                            <span class="game-players"><i class="fas fa-users"></i> ۱-۱۶ نفر</span>
+                        </div>
+                        <div class="game-actions">
+                            <span class="game-price">رایگان</span>
+                            <button class="btn btn-primary btn-small">نصب</button>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- بازی 2 -->
+                <div class="all-game-card animate-slide-up" style="animation-delay: 0.1s">
+                    <div class="all-game-image">
+                        <img src="./img/maxresdefault-15-5-1-585x329.jpg" alt="بازی ورزشی">
+                        <div class="game-badge">جدید</div>
+                    </div>
+                    <div class="all-game-content">
+                        <h3 class="game-title">Extreme Sports 2023</h3>
+                        <p class="game-description">بازی ورزشی اکسترم با گرافیک واقعی</p>
+                        <div class="game-details">
+                            <span class="game-size"><i class="fas fa-download"></i> ۳۲ GB</span>
+                            <span class="game-players"><i class="fas fa-users"></i> ۱-۸ نفر</span>
+                        </div>
+                        <div class="game-actions">
+                            <span class="game-price">۱,۲۹۰,۰۰۰ تومان</span>
+                            <button class="btn btn-primary btn-small">خرید</button>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- بازی 3 -->
+                <div class="all-game-card animate-slide-up" style="animation-delay: 0.2s">
+                    <div class="all-game-image">
+                        <img src="./img/large_be0585da-40de-44ca-939a-af1b7b867ddf.webp" alt="بازی ماجراجویی">
+                        <div class="game-badge">پرفروش</div>
+                    </div>
+                    <div class="all-game-content">
+                        <h3 class="game-title">Lost Kingdom</h3>
+                        <p class="game-description">ماجراجویی در قلمروی گمشده</p>
+                        <div class="game-details">
+                            <span class="game-size"><i class="fas fa-download"></i> ۶۸ GB</span>
+                            <span class="game-players"><i class="fas fa-users"></i> ۱ نفر</span>
+                        </div>
+                        <div class="game-actions">
+                            <span class="game-price">۱,۸۹۰,۰۰۰ تومان</span>
+                            <button class="btn btn-primary btn-small">خرید</button>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- بازی 4 -->
+                <div class="all-game-card animate-slide-up" style="animation-delay: 0.3s">
+                    <div class="all-game-image">
+                        <img src="./img/images (1).jpg" alt="بازی مسابقه‌ای">
+                        <div class="game-badge">آنلاین</div>
+                    </div>
+                    <div class="all-game-content">
+                        <h3 class="game-title">Speed Racers Ultimate</h3>
+                        <p class="game-description">مسابقات سرعت با ماشین‌های سوپراسپورت</p>
+                        <div class="game-details">
+                            <span class="game-size"><i class="fas fa-download"></i> ۴۰ GB</span>
+                            <span class="game-players"><i class="fas fa-users"></i> ۱-۱۲ نفر</span>
+                        </div>
+                        <div class="game-actions">
+                            <span class="game-price">۱,۴۵۰,۰۰۰ تومان</span>
+                            <button class="btn btn-primary btn-small">خرید</button>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- بازی 5 -->
+                <div class="all-game-card animate-slide-up" style="animation-delay: 0.4s">
+                    <div class="all-game-image">
+                        <img src="./img/cf926c1b-5463-4757-b0b6-9be98ff00cee.webp" alt="بازی استراتژی">
+                        <div class="game-badge">استراتژی</div>
+                    </div>
+                    <div class="all-game-content">
+                        <h3 class="game-title">Empire Builders</h3>
+                        <p class="game-description">استراتژی زمان واقعی برای ساخت امپراطوری</p>
+                        <div class="game-details">
+                            <span class="game-size"><i class="fas fa-download"></i> ۲۵ GB</span>
+                            <span class="game-players"><i class="fas fa-users"></i> ۱-۴ نفر</span>
+                        </div>
+                        <div class="game-actions">
+                            <span class="game-price">رایگان</span>
+                            <button class="btn btn-primary btn-small">نصب</button>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- بازی 6 -->
+                <div class="all-game-card animate-slide-up" style="animation-delay: 0.5s">
+                    <div class="all-game-image">
+                        <img src="./img/images (2).jpg" alt="بازی تیراندازی">
+                        <div class="game-badge">اکشن</div>
+                    </div>
+                    <div class="all-game-content">
+                        <h3 class="game-title">Battlefield Legends</h3>
+                        <p class="game-description">تیراندازی اول شخص با گرافیک فوق‌العاده</p>
+                        <div class="game-details">
+                            <span class="game-size"><i class="fas fa-download"></i> ۷۲ GB</span>
+                            <span class="game-players"><i class="fas fa-users"></i> ۱-۶۴ نفر</span>
+                        </div>
+                        <div class="game-actions">
+                            <span class="game-price">۲,۱۹۰,۰۰۰ تومان</span>
+                            <button class="btn btn-primary btn-small">خرید</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="games-pagination">
+                <button class="btn btn-outline">بازی‌های بیشتر</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- بخش پیش‌نمایش بازی‌ها -->
+    <section class="section sneak-peeks games-sneak">
+        <div class="container">
+            <div class="sneak-peeks-content">
+                <div class="sneak-peeks-text">
+                    <h2 class="section-title">کشف دنیای بازی واقعیت مجازی</h2>
+                    <p class="section-subtitle">
+                        یکی از ویژگی‌های استاندارد این وبسایت بازی، تبلیغ محدوده راهنماها و معرفی‌ها است. این به من کمک کرده است تا مهارت‌های خود را در زمینه طراحی، روابط محتوا و عادات تصمیم‌گیری در جامعه بازی‌ها بسازم.
+                    </p>
+                    <div class="sneak-peeks-actions">
+                        <a href="#" class="btn btn-primary">پیش‌نمایش‌ها</a>
+                        <a href="#" class="btn btn-secondary">تماشای تریلرها</a>
+                    </div>
+                </div>
+                <div class="sneak-peeks-image">
+                    <div class="video-container">
+                        <img src="./img/AW-16568i.jpg" alt="واقعیت مجازی">
+                        <button class="video-play-btn">
+                            <i class="fas fa-play"></i>
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- فوتر -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <a href="index.html" class="footer-logo">
+                        <i class="fas fa-gamepad"></i>
+                        <span>Reality</span>Gaming
+                    </a>
+                    <p class="footer-description">
+                        یک وبسایت طراحی شده برای رهبران دنیای بازی که شامل عناصری مانند شخصیت‌های بازی، نمادهای iconic، رنگ‌های جذاب و موسیقی متنوع است.
+                    </p>
+                    <div class="social-icons">
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-youtube"></i></a>
+                        <a href="#"><i class="fab fa-discord"></i></a>
+                    </div>
+                </div>
+                
+                <div class="footer-section">
+                    <h3 class="footer-title">شرکت</h3>
+                    <ul class="footer-links">
+                        <li><a href="products.html">محصولات</a></li>
+                        <li><a href="games.html">اپ‌ها و بازی‌ها</a></li>
+                        <li><a href="about.html">درباره ما</a></li>
+                        <li><a href="features.html">ویژگی‌ها</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-section">
+                    <h3 class="footer-title">کمک</h3>
+                    <ul class="footer-links">
+                        <li><a href="#">پشتیبانی</a></li>
+                        <li><a href="#">درباره</a></li>
+                        <li><a href="#">تماس با ما</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-section">
+                    <h3 class="footer-title">منابع</h3>
+                    <ul class="footer-links">
+                        <li><a href="#">بازیکنان</a></li>
+                        <li><a href="#">نحوه کمک</a></li>
+                        <li><a href="#">شرایط و ضوابط</a></li>
+                    </ul>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <div class="copyright">
+                    <p>© 2023 Reality Gaming. تمامی حقوق محفوظ است.</p>
+                </div>
+                <div class="footer-bottom-links">
+                    <a href="#">حریم خصوصی</a>
+                    <a href="#">کوکی‌ها</a>
+                    <a href="#">قوانین</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/script.js"></script>
+    <script src="js/theme.js"></script>
+    <script src="js/games.js"></script>
+</body>
+</html>

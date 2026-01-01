@@ -1,0 +1,433 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>محصولات - Reality Gaming</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@400;500;700;900&family=Orbitron:wght@400;700;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/animations.css">
+</head>
+<body>
+    <!-- هدر -->
+    <header class="header">
+        <nav class="navbar">
+            <div class="nav-container">
+                <a href="index.html" class="logo">
+                    <i class="fas fa-gamepad"></i>
+                    <span>Reality</span>Gaming
+                </a>
+                
+                <div class="nav-links" id="navLinks">
+                    <a href="index.html" class="nav-link"><i class="fas fa-home"></i> صفحه اصلی</a>
+                    <a href="products.html" class="nav-link active"><i class="fas fa-box"></i> محصولات</a>
+                    <a href="games.html" class="nav-link"><i class="fas fa-gamepad"></i> بازی‌ها</a>
+                    <a href="features.html" class="nav-link"><i class="fas fa-star"></i> ویژگی‌ها</a>
+                    <a href="about.html" class="nav-link"><i class="fas fa-info-circle"></i> درباره ما</a>
+                </div>
+                
+                <div class="nav-actions">
+                    <button class="theme-toggle" id="themeToggle">
+                        <i class="fas fa-moon"></i>
+                    </button>
+                    <button class="btn btn-primary">ورود / ثبت‌نام</button>
+                    <button class="mobile-menu-btn" id="mobileMenuBtn">
+                        <i class="fas fa-bars"></i>
+                    </button>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <!-- هیرو صفحه محصولات -->
+    <section class="page-hero">
+        <div class="container">
+            <div class="page-hero-content animate-fade-in">
+                <h1 class="page-title">محصولات حرفه‌ای گیمینگ</h1>
+                <p class="page-subtitle">بهترین تجهیزات و لوازم جانبی برای تجربه بازی بی‌نظیر</p>
+                <div class="page-hero-breadcrumb">
+                    <a href="index.html">صفحه اصلی</a> / <span>محصولات</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- بخش محصولات -->
+    <section class="section products-page">
+        <div class="container">
+            <div class="products-filter">
+                <div class="filter-options">
+                    <button class="filter-btn active" data-filter="all">همه</button>
+                    <button class="filter-btn" data-filter="consoles">کنسول‌ها</button>
+                    <button class="filter-btn" data-filter="accessories">لوازم جانبی</button>
+                    <button class="filter-btn" data-filter="vr">واقعیت مجازی</button>
+                    <button class="filter-btn" data-filter="pc">کامپیوتر گیمینگ</button>
+                </div>
+                
+                <div class="filter-sort">
+                    <select id="sortProducts" class="sort-select">
+                        <option value="default">مرتب‌سازی: پیش‌فرض</option>
+                        <option value="price-low">قیمت: کم به زیاد</option>
+                        <option value="price-high">قیمت: زیاد به کم</option>
+                        <option value="popular">محبوب‌ترین</option>
+                        <option value="new">جدیدترین</option>
+                    </select>
+                </div>
+            </div>
+            
+            <div class="products-grid" id="productsContainer">
+                <!-- محصول 1 -->
+                <div class="product-card animate-scale" data-category="consoles">
+                    <div class="product-image">
+                        <img src="./img/595391e4d2df4a7abe2bf524f7cdb985.webp" alt="کنسول بازی">
+                        <div class="product-badge">پرفروش</div>
+                        <button class="product-wishlist">
+                            <i class="far fa-heart"></i>
+                        </button>
+                    </div>
+                    <div class="product-content">
+                        <h3 class="product-title">کنسول GameStation Pro</h3>
+                        <p class="product-description">کنسول نسل جدید با گرافیک 4K و عملکرد فوق‌العاده</p>
+                        <div class="product-price">
+                            <span class="current-price">۱۲,۹۹۰,۰۰۰ تومان</span>
+                            <span class="original-price">۱۴,۵۰۰,۰۰۰ تومان</span>
+                        </div>
+                        <div class="product-rating">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star-half-alt"></i>
+                            <span>(۴۲ نظر)</span>
+                        </div>
+                        <div class="product-actions">
+                            <button class="btn btn-primary btn-small add-to-cart" data-product="1">
+                                <i class="fas fa-shopping-cart"></i> افزودن به سبد
+                            </button>
+                            <button class="btn btn-outline btn-small product-details" data-product="1">
+                                جزئیات
+                            </button>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- محصول 2 -->
+                <div class="product-card animate-scale" data-category="accessories" style="animation-delay: 0.1s">
+                    <div class="product-image">
+                        <img src="./img/هدست-گیمینگ-OVLENG-مدل-GT93.jpg" alt="هدست گیمینگ">
+                        <div class="product-badge">جدید</div>
+                        <button class="product-wishlist">
+                            <i class="far fa-heart"></i>
+                        </button>
+                    </div>
+                    <div class="product-content">
+                        <h3 class="product-title">هدست Gaming Pro X</h3>
+                        <p class="product-description">هدست حرفه‌ای با صدای فراگیر و میکروفون باکیفیت</p>
+                        <div class="product-price">
+                            <span class="current-price">۳,۲۹۰,۰۰۰ تومان</span>
+                        </div>
+                        <div class="product-rating">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="far fa-star"></i>
+                            <span>(۲۸ نظر)</span>
+                        </div>
+                        <div class="product-actions">
+                            <button class="btn btn-primary btn-small add-to-cart" data-product="2">
+                                <i class="fas fa-shopping-cart"></i> افزودن به سبد
+                            </button>
+                            <button class="btn btn-outline btn-small product-details" data-product="2">
+                                جزئیات
+                            </button>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- محصول 3 -->
+                <div class="product-card animate-scale" data-category="vr" style="animation-delay: 0.2s">
+                    <div class="product-image">
+                        <img src="./img/yopshop.ir-onikuma-k10-6.jpg" alt="هدست VR">
+                        <div class="product-badge">ویژه</div>
+                        <button class="product-wishlist">
+                            <i class="far fa-heart"></i>
+                        </button>
+                    </div>
+                    <div class="product-content">
+                        <h3 class="product-title">هدست Reality VR 360</h3>
+                        <p class="product-description">واقعیت مجازی کامل با رزولوشن بالا و ردیابی حرکتی</p>
+                        <div class="product-price">
+                            <span class="current-price">۸,۷۵۰,۰۰۰ تومان</span>
+                            <span class="original-price">۹,۹۰۰,۰۰۰ تومان</span>
+                        </div>
+                        <div class="product-rating">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <span>(۶۷ نظر)</span>
+                        </div>
+                        <div class="product-actions">
+                            <button class="btn btn-primary btn-small add-to-cart" data-product="3">
+                                <i class="fas fa-shopping-cart"></i> افزودن به سبد
+                            </button>
+                            <button class="btn btn-outline btn-small product-details" data-product="3">
+                                جزئیات
+                            </button>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- محصول 4 -->
+                <div class="product-card animate-scale" data-category="pc" style="animation-delay: 0.3s">
+                    <div class="product-image">
+                        <img src="./img/لیست-قیمت-لپ-تاپ-ایسوس.jpg" alt="کامپیوتر گیمینگ">
+                        <div class="product-badge">پیش‌نهاد</div>
+                        <button class="product-wishlist">
+                            <i class="far fa-heart"></i>
+                        </button>
+                    </div>
+                    <div class="product-content">
+                        <h3 class="product-title">کامپیوتر گیمینگ Titan X</h3>
+                        <p class="product-description">سیستم قدرتمند با کارت گرافیک RTX 4090 و پردازنده i9</p>
+                        <div class="product-price">
+                            <span class="current-price">۶۵,۹۰۰,۰۰۰ تومان</span>
+                        </div>
+                        <div class="product-rating">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star-half-alt"></i>
+                            <span>(۳۴ نظر)</span>
+                        </div>
+                        <div class="product-actions">
+                            <button class="btn btn-primary btn-small add-to-cart" data-product="4">
+                                <i class="fas fa-shopping-cart"></i> افزودن به سبد
+                            </button>
+                            <button class="btn btn-outline btn-small product-details" data-product="4">
+                                جزئیات
+                            </button>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- محصول 5 -->
+                <div class="product-card animate-scale" data-category="accessories" style="animation-delay: 0.4s">
+                    <div class="product-image">
+                        <img src="./img/1.jpg" alt="کیبورد گیمینگ">
+                        <div class="product-badge">تخفیف</div>
+                        <button class="product-wishlist">
+                            <i class="far fa-heart"></i>
+                        </button>
+                    </div>
+                    <div class="product-content">
+                        <h3 class="product-title">کیبورد مکانیکی RGB</h3>
+                        <p class="product-description">کیبورد مکانیکی با نورپردازی RGB و کلیدهای قابل برنامه‌ریزی</p>
+                        <div class="product-price">
+                            <span class="current-price">۲,۴۵۰,۰۰۰ تومان</span>
+                            <span class="original-price">۳,۲۰۰,۰۰۰ تومان</span>
+                        </div>
+                        <div class="product-rating">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="far fa-star"></i>
+                            <span>(۵۱ نظر)</span>
+                        </div>
+                        <div class="product-actions">
+                            <button class="btn btn-primary btn-small add-to-cart" data-product="5">
+                                <i class="fas fa-shopping-cart"></i> افزودن به سبد
+                            </button>
+                            <button class="btn btn-outline btn-small product-details" data-product="5">
+                                جزئیات
+                            </button>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- محصول 6 -->
+                <div class="product-card animate-scale" data-category="consoles" style="animation-delay: 0.5s">
+                    <div class="product-image">
+                        <img src="./img/595391e4d2df4a7abe2bf524f7cdb985.webp" alt="کنسول دستی">
+                        <div class="product-badge">محبوب</div>
+                        <button class="product-wishlist">
+                            <i class="far fa-heart"></i>
+                        </button>
+                    </div>
+                    <div class="product-content">
+                        <h3 class="product-title">کنسول دستی PlayGo</h3>
+                        <p class="product-description">کنسول قابل حمل با باتری ماندگار و نمایشگر OLED</p>
+                        <div class="product-price">
+                            <span class="current-price">۷,۸۹۰,۰۰۰ تومان</span>
+                        </div>
+                        <div class="product-rating">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star-half-alt"></i>
+                            <span>(۷۳ نظر)</span>
+                        </div>
+                        <div class="product-actions">
+                            <button class="btn btn-primary btn-small add-to-cart" data-product="6">
+                                <i class="fas fa-shopping-cart"></i> افزودن به سبد
+                            </button>
+                            <button class="btn btn-outline btn-small product-details" data-product="6">
+                                جزئیات
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="products-pagination">
+                <button class="pagination-btn active">۱</button>
+                <button class="pagination-btn">۲</button>
+                <button class="pagination-btn">۳</button>
+                <button class="pagination-btn">۴</button>
+                <button class="pagination-btn next">بعدی <i class="fas fa-arrow-left"></i></button>
+            </div>
+        </div>
+    </section>
+
+    <!-- بخش ویژگی‌های محصولات -->
+    <section class="section product-features">
+        <div class="container">
+            <h2 class="section-title">چرا محصولات ما را انتخاب کنید؟</h2>
+            <p class="section-subtitle">کیفیت بالا، گارانتی معتبر و پشتیبانی ۲۴ ساعته</p>
+            
+            <div class="features-grid">
+                <div class="feature-item animate-fade-up">
+                    <div class="feature-icon">
+                        <i class="fas fa-shield-alt"></i>
+                    </div>
+                    <h3 class="feature-title">گارانتی طلایی</h3>
+                    <p class="feature-description">گارانتی ۲۴ ماهه برای تمام محصولات با خدمات پس از فروش عالی</p>
+                </div>
+                
+                <div class="feature-item animate-fade-up" style="animation-delay: 0.1s">
+                    <div class="feature-icon">
+                        <i class="fas fa-shipping-fast"></i>
+                    </div>
+                    <h3 class="feature-title">ارسال سریع</h3>
+                    <p class="feature-description">ارسال رایگان برای خریدهای بالای ۵ میلیون تومان در کمتر از ۴۸ ساعت</p>
+                </div>
+                
+                <div class="feature-item animate-fade-up" style="animation-delay: 0.2s">
+                    <div class="feature-icon">
+                        <i class="fas fa-headset"></i>
+                    </div>
+                    <h3 class="feature-title">پشتیبانی ۲۴/۷</h3>
+                    <p class="feature-description">پشتیبانی آنلاین و تلفنی در تمام ساعات شبانه‌روز</p>
+                </div>
+                
+                <div class="feature-item animate-fade-up" style="animation-delay: 0.3s">
+                    <div class="feature-icon">
+                        <i class="fas fa-exchange-alt"></i>
+                    </div>
+                    <h3 class="feature-title">بازگشت ۱۴ روزه</h3>
+                    <p class="feature-description">امکان بازگشت محصول تا ۱۴ روز پس از خرید در صورت عدم رضایت</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- فوتر -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <a href="index.html" class="footer-logo">
+                        <i class="fas fa-gamepad"></i>
+                        <span>Reality</span>Gaming
+                    </a>
+                    <p class="footer-description">
+                        یک وبسایت طراحی شده برای رهبران دنیای بازی که شامل عناصری مانند شخصیت‌های بازی، نمادهای iconic، رنگ‌های جذاب و موسیقی متنوع است.
+                    </p>
+                    <div class="social-icons">
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-youtube"></i></a>
+                        <a href="#"><i class="fab fa-discord"></i></a>
+                    </div>
+                </div>
+                
+                <div class="footer-section">
+                    <h3 class="footer-title">شرکت</h3>
+                    <ul class="footer-links">
+                        <li><a href="products.html">محصولات</a></li>
+                        <li><a href="games.html">اپ‌ها و بازی‌ها</a></li>
+                        <li><a href="about.html">درباره ما</a></li>
+                        <li><a href="features.html">ویژگی‌ها</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-section">
+                    <h3 class="footer-title">کمک</h3>
+                    <ul class="footer-links">
+                        <li><a href="#">پشتیبانی</a></li>
+                        <li><a href="#">درباره</a></li>
+                        <li><a href="#">تماس با ما</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-section">
+                    <h3 class="footer-title">منابع</h3>
+                    <ul class="footer-links">
+                        <li><a href="#">بازیکنان</a></li>
+                        <li><a href="#">نحوه کمک</a></li>
+                        <li><a href="#">شرایط و ضوابط</a></li>
+                    </ul>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <div class="copyright">
+                    <p>© 2023 Reality Gaming. تمامی حقوق محفوظ است.</p>
+                </div>
+                <div class="footer-bottom-links">
+                    <a href="#">حریم خصوصی</a>
+                    <a href="#">کوکی‌ها</a>
+                    <a href="#">قوانین</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- سبد خرید -->
+    <div class="cart-sidebar" id="cartSidebar">
+        <div class="cart-header">
+            <h3>سبد خرید <span id="cartCount">(۰)</span></h3>
+            <button class="cart-close" id="cartClose">
+                <i class="fas fa-times"></i>
+            </button>
+        </div>
+        <div class="cart-items" id="cartItems">
+            <!-- آیتم‌های سبد خرید -->
+            <div class="cart-empty">
+                <i class="fas fa-shopping-cart"></i>
+                <p>سبد خرید شما خالی است</p>
+            </div>
+        </div>
+        <div class="cart-footer">
+            <div class="cart-total">
+                <span>مجموع:</span>
+                <span id="cartTotal">۰ تومان</span>
+            </div>
+            <button class="btn btn-primary btn-block" id="checkoutBtn">تکمیل خرید</button>
+        </div>
+    </div>
+    
+    <div class="cart-overlay" id="cartOverlay"></div>
+
+    <script src="js/script.js"></script>
+    <script src="js/theme.js"></script>
+    <script src="js/products.js"></script>
+</body>
+</html>

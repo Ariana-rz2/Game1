@@ -1,0 +1,206 @@
+
+
+@media (max-width: 1200px) {
+    .container {
+        max-width: 100%;
+        padding: 0 15px;
+    }
+}
+
+@media (max-width: 992px) {
+    .hero-title {
+        font-size: 2.8rem;
+    }
+    
+    .page-title {
+        font-size: 2.5rem;
+    }
+    
+    .section-title {
+        font-size: 2.2rem;
+    }
+    
+    .tab-content-inner {
+        grid-template-columns: 1fr;
+    }
+    
+    .mission-content, .vision-content {
+        grid-template-columns: 1fr;
+    }
+}
+
+@media (max-width: 768px) {
+    .hero-title {
+        font-size: 2.3rem;
+    }
+    
+    .page-title {
+        font-size: 2rem;
+    }
+    
+    .section-title {
+        font-size: 1.8rem;
+    }
+    
+    .hero-description, .page-subtitle, .section-subtitle {
+        font-size: 1rem;
+    }
+    
+    .products-filter {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+    
+    .filter-options {
+        width: 100%;
+        overflow-x: auto;
+        padding-bottom: 10px;
+    }
+    
+    .featured-game-overlay {
+        flex-direction: column;
+        gap: 10px;
+    }
+    
+    .tabs-header {
+        flex-direction: column;
+    }
+    
+    .tab-btn {
+        width: 100%;
+        text-align: right;
+        border-bottom: 1px solid var(--border-color);
+    }
+    
+    .tab-pane {
+        padding: 30px;
+    }
+    
+    .timeline::before {
+        right: 30px;
+    }
+    
+    .timeline-item {
+        width: 100%;
+        margin: 0 0 50px 0 !important;
+        padding: 0 0 0 80px !important;
+        text-align: right !important;
+    }
+    
+    .timeline-date {
+        right: auto !important;
+        left: 0 !important;
+    }
+    
+    .cart-sidebar {
+        width: 100%;
+        max-width: 350px;
+    }
+}
+
+@media (max-width: 576px) {
+    .hero-title {
+        font-size: 1.8rem;
+    }
+    
+    .page-title {
+        font-size: 1.6rem;
+    }
+    
+    .section-title {
+        font-size: 1.5rem;
+    }
+    
+    .hero-buttons, .cta-buttons, .sneak-peeks-actions {
+        flex-direction: column;
+        width: 100%;
+    }
+    
+    .hero-buttons .btn,
+    .cta-buttons .btn,
+    .sneak-peeks-actions .btn {
+        width: 100%;
+    }
+    
+    .hero-stats {
+        flex-direction: column;
+        gap: 30px;
+    }
+    
+    .stat-number {
+        font-size: 2.5rem;
+    }
+    
+    .products-grid, .games-grid, .all-games-grid {
+        grid-template-columns: 1fr;
+    }
+    
+    .product-actions {
+        flex-direction: column;
+    }
+    
+    .product-actions .btn {
+        width: 100%;
+    }
+    
+    .cart-item {
+        flex-direction: column;
+        align-items: flex-start;
+        text-align: right;
+    }
+    
+    .cart-item-image {
+        align-self: center;
+    }
+    
+    .cart-item-details {
+        width: 100%;
+    }
+    
+    .cart-item-quantity {
+        justify-content: center;
+    }
+    
+    .partner-logo {
+        width: 45%;
+    }
+}
+
+/* رسپانسیو برای ارتفاع */
+@media (max-height: 700px) {
+    .hero {
+        min-height: 700px;
+        padding-top: 80px;
+    }
+    
+    .hero-title {
+        font-size: 2rem;
+    }
+    
+    .hero-stats {
+        margin-top: 40px;
+    }
+}
+
+/* رسپانسیو برای حالت landscape موبایل */
+@media (max-height: 500px) and (orientation: landscape) {
+    .hero {
+        min-height: 500px;
+        padding-top: 60px;
+    }
+    
+    .hero-title {
+        font-size: 1.8rem;
+    }
+    
+    .hero-description {
+        font-size: 0.9rem;
+        margin-bottom: 20px;
+    }
+    
+    .hero-stats {
+        margin-top: 20px;
+        flex-direction: row;
+        flex-wrap: wrap;
+    }
+}
